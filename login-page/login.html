@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DocFinder - Google Login</title>
+  <link rel="stylesheet" href="login.css">
+  <!-- Use the *compat* builds so namespaced API (firebase.auth()) works -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+</head>
+<body>
+   <div class="card">
+    <!-- Logo + Title -->
+    <div class="header">
+      <img src="images/img.jpg" alt="DocFinder Logo" class="logo">
+      <h1>DocFinder — Login</h1>
+    </div>
+
+    <!-- Buttons -->
+    <button id="loginBtn" class="btn google-btn">
+      <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google Logo" class="google-logo">
+    </button>
+    <button id="logoutBtn" class="btn" style="display:none;background:#28a745">Logout</button>
+    <div id="userInfo"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

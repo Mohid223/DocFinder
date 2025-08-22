@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocFinder</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <!-- header+navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo-area">
+        <img src="images/img.jpg" alt="DocFinder Logo" class="logo">
+        <h1>DocFinder</h1>
+      </div>
+
+       <!--  Navbar Menu -->
+      <button class="menu-btn">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="../login-page/login.html" id="logoutBtn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="intro">
+      <h2>Find the Right Doctor Near You</h2>
+      <p>Enter your health issue and get recommendations instantly</p>
+    </div>
+
+    <form>
+      <div>
+        <label for="disease">Enter Your Disease</label>
+        <input type="text" id="disease" placeholder="e.g. Fever, Diabetes, Back Pain" required>
+      </div>
+
+      <div>
+        <label for="location">Your Location</label>
+        <input type="text" id="location" placeholder="e.g. Kolkata, Delhi" required>
+      </div>
+
+      <button type="submit">Find Doctors</button>
+    </form>
+
+    <div class="suggestions">
+      <h3>Suggested Doctors Near You</h3>
+
+      <div class="doctor-card">
+        <div class="doctor-info">
+          <h4>Dr. Ananya Sharma</h4>
+          <p>Specialist: General Physician</p>
+          <p>Location: Salt Lake, Kolkata</p>
+        </div>
+        <button class="doctor-btn">Book</button>
+      </div>
+
+      <div class="doctor-card">
+        <div class="doctor-info">
+          <h4>Dr. Rajiv Kapoor</h4>
+          <p>Specialist: Cardiologist</p>
+          <p>Location: Park Street, Kolkata</p>
+        </div>
+        <button class="doctor-btn">Book</button>
+      </div>
+
+    </div>
+  </div>
+   <script src="home.js"></script>
+
+
+</body>
+</html>
