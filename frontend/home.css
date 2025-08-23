@@ -41,39 +41,46 @@ body {
   background: #eee;
 }
 
-/* Links hidden by default */
 .nav-links {
   display: none;
   flex-direction: column;
-  background: #333;
   position: absolute;
   top: 60px;
   right: 10px;
-  width: 200px;
-  border-radius: 8px;
-  padding: 10px;
-  transition: all 0.3s ease;
+  width: 220px;
+
+  background: #fff;          /* ← was #333 */
+  border-radius: 12px;
+  padding: 10px 0;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+  z-index: 1000;
 }
 
-.nav-links.active {
-  display: flex;
-}
+.nav-links.active { display: flex; }
 
-.nav-links li {
-  margin: 10px 0;
-}
+.nav-links li { list-style: none; }
 
 .nav-links a {
-  color: rgb(19, 19, 19);
+  display: block;
+  padding: 12px 18px;
   text-decoration: none;
+  color: #222;
+  text-align: center;
+  font-weight: 600;
   font-size: 16px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease, transform 0.25s ease;
+}
+
+.nav-links a:hover {
+ color: white;  
+  transform: scale(1.05);
+
 }
 
 /* Desktop view */
 @media (min-width: 768px) {
-  .menu-btn {
-    display: none; /* hide button on desktop */
-  }
+  .menu-btn { display: none; }
 
   .nav-links {
     display: flex !important;
@@ -82,17 +89,12 @@ body {
     background: transparent;
     width: auto;
     padding: 0;
+    box-shadow: none;
   }
 
-  .nav-links li {
-    margin: 0 15px;
-  }
-
-  .nav-links a {
-    color: #141313;
-  }
+  .nav-links li { margin: 0 15px; }
+  .nav-links a { color: #141313; text-align: left; padding: 8px 0; }
 }
-
  
 
 .logo-area {
@@ -134,12 +136,16 @@ header h1 {
     margin-bottom: 0.5rem;
     color: #2b2d42;
 }
-
+.intro h2:hover{
+    color: #00f2fe;
+}
 .intro p {
     color: #555;
     font-size: 1rem;
 }
-
+.intro p:hover{
+    color: #00f2fe;
+}
 form {
     display: flex;
     flex-direction: column;
@@ -183,53 +189,71 @@ button:hover {
 }
 
 .suggestions {
-    margin-top: 2.5rem;
-    background: #f1f7ff;
-    padding: 1.5rem;
-    border-radius: 15px;
-    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  padding: 30px 20px;
 }
 
 .suggestions h3 {
-    margin-bottom: 1rem;
-    color: #2b2d42;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
 }
 
 .doctor-card {
-    background: white;
-    border-radius: 12px;
-    padding: 1rem 1.5rem;
-    margin-bottom: 1rem;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-4px);
+}
+
+.doctor-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.doctor-info {
+  flex: 1;
+  text-align: left;
 }
 
 .doctor-info h4 {
-    margin-bottom: 0.3rem;
-    font-size: 1.1rem;
-    color: #333;
+  margin: 0;
+  font-size: 18px;
+  color: #222;
 }
 
 .doctor-info p {
-    font-size: 0.9rem;
-    color: #555;
+  font-size: 14px;
+  color: #555;
+  margin: 3px 0;
 }
 
 .doctor-btn {
-    background: #4facfe;
-    border: none;
-    color: white;
-    padding: 0.5rem 1rem;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: 0.3s;
+  text-decoration: none;
+  background: #007BFF;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s;
 }
 
 .doctor-btn:hover {
-    background: #3a8dde;
+  background: #0056b3;
 }
+
 
 @media (max-width: 600px) {
     .container {
